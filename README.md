@@ -10,5 +10,25 @@
    And below 11 aswell ! ! !
    
     @ . My pronuces are ANY you like to call me but I'd much rather be She/her or He/him ! ! 
-   
+ 
+                 . . . .
+ 
+     I have amazing and awesome friends but I would love to have more ! So feel free to c+h with me but only if I'd let you if i want to be alone than don't c+h nor int with me ! ! ! 
+ 
+     ~|But other than that I would love 
+   to get to meet new people and stuff 
+   and plus I would need to know u a 
+   little bit so yk u can be pinned 
+               actually !
+    
+     Dniuf/c : 18+ but if ur a friend 
+     than its alright ! I have some 
+     friends that are 18+ but it's ok
+     dni.    : 18+ that are disgusting 
+     and stuff plz do not do those with
+     me and all , and especially guilt 
+     trippers I'm not like other victims 
+     I can fight back with my own will
+     and dni if ur a disgusting person
+     that do bad bad things aswell .
     
