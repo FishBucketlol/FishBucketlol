@@ -50,9 +50,23 @@
           The Search for the Levithian
           May madness 2012 ! !
            +others I don't remember 
-
-
-
-
       
-    
+        ! I would love to have friends 
+      in these fandoms so if you are in
+      some of these fandoms plz friend
+                    me ¡
+
+
+        In pt |Pony Town| Im mostly found 
+     in ss2 but if I'm in ss1 jst look 
+   for me in the forsaken area or crk
+   or dandys world area !
+
+     BTW I do not support qwelver and
+    others who did bad things ! !
+
+    ~✧ Feel free to c+h with me 
+       But if I want to be alone
+       don't int / c+h with me ok !
+
+         <!-- START: REPO-PINS -->
