@@ -6,7 +6,11 @@
    
     Im FishBucket ! Also known as SuperStar/StarFish 
      
-   ✧Im still a minor so Adults above 18+ 
-  dni and below 11 dni aswell
+   ✧Im still a minor so respectfully Adults 18+ dni 
+   And below 11 aswell ! ! !
+   
+    @ . My pronuces are ANY you like to call me but I'd much rather be She/her or He/him ! ! 
+   
+    
     
     
