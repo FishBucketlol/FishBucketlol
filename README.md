@@ -4,4 +4,9 @@
 
    ✧ Hihihi 
    
-    Im FishBucket 
+    Im FishBucket ! Also known as SuperStar/StarFish 
+     
+   ✧Im still a minor so Adults above 18+ 
+  dni and below 11 dni aswell
+    
+    
