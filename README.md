@@ -48,8 +48,10 @@
           State SMP 2.5 
           SFAWTDE/DAWTDE
           The Search for the Levithian
-          +Others I certainly don't 
-              remember 
+          May madness 2012 ! !
+           +others I don't remember 
+
+
 
 
       
