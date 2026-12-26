@@ -13,7 +13,7 @@
    
     
     
-    <img width="988" height="1024" alt="1000005604" src="https://github.com/user-attachments/assets/924f8d5a-09e0-4a4e-b604-2e71556f8879" />
+    <img width="988" height="417" alt="1000005604" src="https://github.com/user-attachments/assets/4e4e02fe-4919-4448-a541-935e18987834" />
 
 
    
