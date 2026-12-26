@@ -32,6 +32,25 @@
      and dni if ur a disgusting person
      that do bad bad things aswell .
 
+                 (◍˃ ᵕ ˂◍)
+
+
+     My current fandoms are :
+          Crk ?
+          Dandys world
+          MCYT 
+          Bliss smp
+          Unstable Universe smp
+          Forsaken ?
+          100 days to kill grox ?
+          Phighting ?
+          Lifesteal SMP
+          State SMP 2.5 
+          SFAWTDE/DAWTDE
+          The Search for the Levithian
+          +Others I certainly don't 
+              remember 
+
 
       
     
