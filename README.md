@@ -12,9 +12,3 @@
     @ . My pronuces are ANY you like to call me but I'd much rather be She/her or He/him ! ! 
    
     
-    
-     <img width="988" height="1024" alt="1000005604" src="https://github.com/user-attachments/assets/0b448806-150f-477d-a3d8-02a59f2ba326" />
-
-
-
-   
