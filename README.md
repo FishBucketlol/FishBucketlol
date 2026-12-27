@@ -20,7 +20,10 @@
    and plus I would need to know u a 
    little bit so yk u can be pinned 
                actually !
+
     
+    <img width="2816" height="352" alt="1000005610" src="https://github.com/user-attachments/assets/0411213b-ef20-4842-b109-3640af5cfaa6" /> 
+     
      Dniuf/c : 18+ but if ur a friend 
      than its alright ! I have some 
      friends that are 18+ but it's ok
