@@ -4,14 +4,14 @@
 
    ˚.୨୧˚ Hihihi 
    
-    Im FishBucket ! Also known as SuperStar/StarFish 
+  ⠀𐐪  Im FishBucket ! Also known as SuperStar/StarFish 
      
    ✧Im still a minor so respectfully Adults 18+ dni 
    And below 11 aswell ! ! !
    
-    @ . My pronuces are ANY you like to call me but I'd much rather be She/her or He/him ! ! 
+    @ . My pronuces are ANY you like to call me but I'd much rather be She/her or He/him ! 𖥔
  
-                 . . . .
+                 . . ★ ‧ . .
  
     .𖥔 I have amazing and awesome friends but I would love to have more ! So feel free to c+h with me but only if I'd let you if i want to be alone than don't c+h nor int with me ! ! ! ᐟ⋆
  
@@ -21,6 +21,8 @@
    little bit so yk u can be pinned 
              actually ! |~
         <img width="2223" height="200" alt="1000005610" src="https://github.com/user-attachments/assets/a1762012-c480-460d-bd84-effa6e89dfda" />
+
+              ₊  ◞　˙　　˳　　⁺　　
 
     ◟♯ . /Dni : Above 18+ ppl that are    very 
      ...   very disgusting and all and
