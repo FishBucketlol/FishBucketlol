@@ -20,5 +20,5 @@
    and plus I would need to know u a 
    little bit so yk u can be pinned 
              actually ! |~
-        <img width="2223" height="300" alt="1000005610" src="https://github.com/user-attachments/assets/a1762012-c480-460d-bd84-effa6e89dfda" />
+        <img width="2223" height="200" alt="1000005610" src="https://github.com/user-attachments/assets/a1762012-c480-460d-bd84-effa6e89dfda" />
 
