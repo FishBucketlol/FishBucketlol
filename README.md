@@ -22,3 +22,17 @@
              actually ! |~
         <img width="2223" height="200" alt="1000005610" src="https://github.com/user-attachments/assets/a1762012-c480-460d-bd84-effa6e89dfda" />
 
+    ✧Dni : Above 18+ ppl that are very 
+     ...   very disgusting and all and
+     ...   don't try guilt tripping me
+     ...   into thinking im about to say
+     ...   your right or i apologise for
+     ...   something i said calmly 
+
+    ✧dniuf/c : if ur 18+ and not
+     .......    disgusting and stuff than
+     .......    your all good becuz i 
+     .......    don't mind having some
+     .......    friends that are older 
+     .......    than me but dni if ur 
+     .......    genuinely very disgusting 
