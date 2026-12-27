@@ -19,58 +19,6 @@
    to get to meet new people and stuff 
    and plus I would need to know u a 
    little bit so yk u can be pinned 
-               actually !
+             actually ! |~
 
-    
-    <img width="2816" height="352" alt="1000005610" src="https://github.com/user-attachments/assets/0411213b-ef20-4842-b109-3640af5cfaa6" /> 
-     
-     Dniuf/c : 18+ but if ur a friend 
-     than its alright ! I have some 
-     friends that are 18+ but it's ok
-     dni.    : 18+ that are disgusting 
-     and stuff plz do not do those with
-     me and all , and especially guilt 
-     trippers I'm not like other victims 
-     I can fight back with my own will
-     and dni if ur a disgusting person
-     that do bad bad things aswell .
-
-                 (◍˃ ᵕ ˂◍)
-
-
-     My current fandoms are :
-          Crk ?
-          Dandys world
-          MCYT 
-          Bliss smp
-          Unstable Universe smp
-          Forsaken ?
-          100 days to kill grox ?
-          Phighting ?
-          Lifesteal SMP
-          State SMP 2.5 
-          SFAWTDE/DAWTDE
-          The Search for the Levithian
-          May madness 2012 ! !
-           +others I don't remember 
-      
-        ! I would love to have friends 
-      in these fandoms so if you are in
-      some of these fandoms plz friend
-                    me ¡
-
-
-        In pt |Pony Town| Im mostly found 
-     in ss2 but if I'm in ss1 jst look 
-   for me in the forsaken area or crk
-   or dandys world area !
-
-     BTW I do not support qwelver and
-    others who did bad things ! !
-
-    ~✧ Feel free to c+h with me 
-       But if I want to be alone
-       don't int / c+h with me ok !
-
-           
-<img width="2816" height="352" alt="1000005610" src="https://github.com/user-attachments/assets/7de5e3f8-a177-4ddf-bd96-c6bf4c492d20" />
+        <img width="2223" height="352" alt="1000005610" src="https://github.com/user-attachments/assets/48072347-8f2e-44e4-a0e6-9985980a25c4" />
