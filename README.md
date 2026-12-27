@@ -37,4 +37,4 @@
      .......    than me but dni if ur 
      .......    genuinely very disgusting 
 
-<img width="1896" height="200" alt="1000005612" src="https://github.com/user-attachments/assets/66c16a28-eef4-43ba-b9f0-07ebacf18dbe" />
+<img width="1896" height="300" alt="1000005612" src="https://github.com/user-attachments/assets/66c16a28-eef4-43ba-b9f0-07ebacf18dbe" />
